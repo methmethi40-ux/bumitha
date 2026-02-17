@@ -138,11 +138,24 @@ A gravity-defying, natural-born gift
 </div>
 
 <div class="section">
-<h2>Rate Bumitha</h2>
-<button class="rate" onclick="alert('🔥 10/10 Chaos Energy')">🔥</button>
-<button class="rate" onclick="alert('💀 Too Powerful For This World')">💀</button>
-<button class="rate" onclick="alert('⚠️ Needs Software Update')">⚠️</button>
+<h2>Rate Bumitha (Public Votes)</h2>
+
+<button class="rate" onclick="vote('fire')">🔥</button>
+<span id="fireCount">0</span>
+
+<button class="rate" onclick="vote('skull')">💀</button>
+<span id="skullCount">0</span>
+
+<button class="rate" onclick="vote('warning')">⚠️</button>
+<span id="warningCount">0</span>
+
+<p style="margin-top:15px; font-weight:bold;">
+Total Votes: <span id="totalVotes">0</span>
+</p>
+
+<button onclick="resetVotes()" style="background:red;color:white;">Reset Votes</button>
 </div>
+
 
 <div class="section">
 <h2>Bumitha Fact Generator</h2>
@@ -155,30 +168,52 @@ Coder: Methuka Koralage <br><br>
 Ideas: Sandas Swarnahansa <br><br>
 &copy; Methuka Codings
 </footer>
-
 <script>
-function toggleMode(){
-    if(document.body.style.backgroundColor === "white"){
-        document.body.style.backgroundColor = "#111";
-        document.body.style.color = "white";
-    } else {
-        document.body.style.backgroundColor = "white";
-        document.body.style.color = "black";
+
+// Load saved votes when page loads
+window.onload = function(){
+    updateDisplay();
+}
+
+function vote(type){
+    let fire = parseInt(localStorage.getItem("fire")) || 0;
+    let skull = parseInt(localStorage.getItem("skull")) || 0;
+    let warning = parseInt(localStorage.getItem("warning")) || 0;
+
+    if(type === "fire"){
+        fire++;
+        localStorage.setItem("fire", fire);
     }
+
+    if(type === "skull"){
+        skull++;
+        localStorage.setItem("skull", skull);
+    }
+
+    if(type === "warning"){
+        warning++;
+        localStorage.setItem("warning", warning);
+    }
+
+    updateDisplay();
 }
 
-function generateFact(){
-    const facts = [
-        "Bumitha once opened the fridge 5 times hoping new food spawned.",
-        "He searches YouTube for 'How to focus' instead of focusing.",
-        "He loses his phone while using it.",
-        "He has main character energy in a side quest situation.",
-        "He says 'I'm coming' while still in bed."
-    ];
+function updateDisplay(){
+    let fire = parseInt(localStorage.getItem("fire")) || 0;
+    let skull = parseInt(localStorage.getItem("skull")) || 0;
+    let warning = parseInt(localStorage.getItem("warning")) || 0;
 
-    let randomFact = facts[Math.floor(Math.random() * facts.length)];
-    document.getElementById("fact").innerText = randomFact;
+    document.getElementById("fireCount").innerText = fire;
+    document.getElementById("skullCount").innerText = skull;
+    document.getElementById("warningCount").innerText = warning;
+    document.getElementById("totalVotes").innerText = fire + skull + warning;
 }
+
+function resetVotes(){
+    localStorage.clear();
+    updateDisplay();
+}
+
 </script>
 
 </body>
