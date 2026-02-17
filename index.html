@@ -1,81 +1,185 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bumitha's kindness</title>
-   
-</head>
-<body>
-    <h1 style="border:2px solid; color: aqua;border-style: groove; border-radius: 5px; box-shadow: 10px 3px 2px red, 10px 3px 2px blue, 10px 3px 2px violet; display:inline; width:100px;height:100px;">Bumitha's heart and the features in it</h1>
-    <br>
-    <br>
-    <br>
-    <header>
-         <h3 style="font-family: sans-serif; font-weight: bold; margin-left: 10px; color: brown; border-bottom:2px dotted blue; display:inline;">who is Bumitha?</h3>
-         <p style="font-weight:lighter":>Bumitha sits down at his desk with a focused look. He opens his textbook, reads exactly one sentence about the Roman Empire, and then realizes his pencil isn't sharp enough. Ten minutes later, he’s organized his entire desk, watched three YouTube tutorials on "How to Focus," and is now researching if penguins have knees. The Roman Empire? Never heard of 'em.</p>
-    </header>   
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bumitha's Kindness</title>
 
-    <br>
-    <div style="border: 3px solid; overflow:auto; width: 450px;height:500px; ">
-   <img src="bumitha2.jpeg" alt="img1" style="float:left; width:200px; height:200px; margin-right:10px;">
-    <pre style="font-family: Verdana, Geneva, Tahoma, sans-serif;  display:flow-root; ">(Verse 1)
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color:#111;
+    color:white;
+    transition:0.4s;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+}
+
+h1{
+    border:2px groove aqua;
+    border-radius:10px;
+    padding:15px;
+    display:inline-block;
+    box-shadow:0 0 20px aqua;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{ box-shadow:0 0 10px aqua; }
+    to{ box-shadow:0 0 25px violet; }
+}
+
+.section{
+    max-width:800px;
+    margin:30px auto;
+    padding:20px;
+    background:#1e1e1e;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.6);
+}
+
+img{
+    width:200px;
+    border-radius:10px;
+    float:left;
+    margin-right:15px;
+    transition:0.3s;
+}
+
+img:hover{
+    transform:scale(1.05) rotate(2deg);
+}
+
+pre{
+    white-space:pre-wrap;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+button{
+    padding:10px 15px;
+    margin:10px 5px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+.toggle{
+    background:aqua;
+}
+
+.rate{
+    background:violet;
+    color:white;
+}
+
+.fact-btn{
+    background:orange;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:blueviolet;
+    margin-top:40px;
+}
+
+.clear{
+    clear:both;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Bumitha's Heart & Legendary Energy</h1>
+<br><br>
+<button class="toggle" onclick="toggleMode()">Switch Dark/Light Mode</button>
+</header>
+
+<div class="section">
+<h2>Who is Bumitha?</h2>
+<p>
+Bumitha sits down at his desk with a focused look. He opens his textbook, reads exactly one sentence,
+and suddenly remembers he needs to reorganize his entire life first.
+Ten minutes later, he’s researching random facts and questioning existence.
+Productivity? Optional.
+Entertainment? Guaranteed.
+</p>
+</div>
+
+<div class="section">
+<img src="bumitha2.jpeg" alt="Bumitha Image">
+
+<pre>
+(Verse 1)
 Walking down the hallway, hear a rhythmic sound
 Like a heavy bass drum shaking up the ground
 Every single step is a tectonic shift
 A gravity-defying, natural-born gift
-The fabric’s under pressure, stretching to the brink
-It’s enough to make a passerby stop and blink
-Yeah, the room gets quiet, then the whispers start
-Because Bumitha’s presence is a work of art.
 </pre>
-<br>
-<pre style="font-family: Verdana, Geneva, Tahoma, sans-serif;  display:flow-root;">
-​(Chorus)
-Bumitha, Bumitha, the center of the room
-With a silhouette that’s going boom-boom-boom
-Left cheek, right cheek, rolling like the sea
-The definition of a massive legacy
-Yeah, the world keeps spinning, but it’s easy to see
-Bumitha’s got the power and the quantity!
-​(Verse 2)
-When they take a seat, the chair begins to pray
-Wishing for some backup to survive the day
-Denim is a challenge, spandex is a friend
-A double-wide delivery that never seems to end
-It’s a panoramic view, it’s a wide-screen scene
-The greatest distribution that the world has ever seen
-No need for a cushion, no need for a throne
-Bumitha’s got a kingdom of their very own.
-​(Chorus)
-Bumitha, Bumitha, the center of the room
-With a silhouette that’s going boom-boom-boom
-Left cheek, right cheek, rolling like the sea
-The definition of a massive legacy
-Yeah, the world keeps spinning, but it’s easy to see
-Bumitha’s got the power and the quantity!
-​(Outro)
-So if you see the motion, if you feel the sway
-Just step aside and let ‘em lead the way
-A double-helping hero, standing proud and tall
-Bumitha’s got enough for each and every one of y'all!
-(Boom-boom-boom...)</pre>
+
+<div class="clear"></div>
 </div>
 
-<br>
-<br>
+<div class="section">
+<h2>Rate Bumitha</h2>
+<button class="rate" onclick="alert('🔥 10/10 Chaos Energy')">🔥</button>
+<button class="rate" onclick="alert('💀 Too Powerful For This World')">💀</button>
+<button class="rate" onclick="alert('⚠️ Needs Software Update')">⚠️</button>
+</div>
 
-<p style="font-size:1.25em; margin-left:15px; color:red">Bumitha is your average guy, usually found standing in the kitchen staring into the fridge like he’s waiting for a sign from a higher power (or for the leftovers to reappear). He’s got that "I’m just here for the snacks" energy. He’s the type of guy who will spend forty minutes looking for his phone while he’s literally using the flashlight on it to see under the couch.</p>
+<div class="section">
+<h2>Bumitha Fact Generator</h2>
+<button class="fact-btn" onclick="generateFact()">Generate Random Fact</button>
+<p id="fact" style="margin-top:15px;"></p>
+</div>
 
-  <hr>
+<footer>
+Coder: Methuka Koralage <br><br>
+Ideas: Sandas Swarnahansa <br><br>
+&copy; Methuka Codings
+</footer>
 
-  <footer style="background-color: blueviolet;">
-    coder:Methuka Koralage
-    <br>
-    <br>
-    Ideas:sandas Swarnahansa
-    <br>
-    &copy;Methuka Codings
-  </footer>
+<script>
+function toggleMode(){
+    if(document.body.style.backgroundColor === "white"){
+        document.body.style.backgroundColor = "#111";
+        document.body.style.color = "white";
+    } else {
+        document.body.style.backgroundColor = "white";
+        document.body.style.color = "black";
+    }
+}
+
+function generateFact(){
+    const facts = [
+        "Bumitha once opened the fridge 5 times hoping new food spawned.",
+        "He searches YouTube for 'How to focus' instead of focusing.",
+        "He loses his phone while using it.",
+        "He has main character energy in a side quest situation.",
+        "He says 'I'm coming' while still in bed."
+    ];
+
+    let randomFact = facts[Math.floor(Math.random() * facts.length)];
+    document.getElementById("fact").innerText = randomFact;
+}
+</script>
+
 </body>
 </html>
